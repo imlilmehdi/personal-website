@@ -1,0 +1,7 @@
+config/secrets.php
+.env
+.env.*
+!.env.example
+storage/*
+!storage/.htaccess
+*.log
