@@ -1,0 +1,41 @@
+Options -Indexes
+
+<FilesMatch "(^\.env|\.sql$|\.log$|\.md$|content\.json$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# فشرده‌سازی Gzip برای سرعت بارگذاری بالا و امتیاز سئو بهتر
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json application/rss+xml image/svg+xml
+</IfModule>
+
+# کش مرورگر برای فایل‌های استاتیک (افزایش امتیاز Core Web Vitals)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/webp "access plus 6 months"
+    ExpiresByType image/jpeg "access plus 6 months"
+    ExpiresByType image/png "access plus 6 months"
+    ExpiresByType image/svg+xml "access plus 6 months"
+    ExpiresByType image/x-icon "access plus 6 months"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+
+# برای اجبار HTTPS و یکپارچه‌سازی دامنه بدون www، چهار خط زیر را از حالت کامنت خارج کن:
+# RewriteEngine On
+# RewriteCond %{HTTPS} off [OR]
+# RewriteCond %{HTTP_HOST} ^www\.mahditorkamanpari\.ir$ [NC]
+# RewriteRule ^(.*)$ https://mahditorkamanpari.ir/$1 [L,R=301]

@@ -1,0 +1,25 @@
+{
+  "name": "مهدی ترکمان پری | مهندس شبکه، VoIP، امنیت و برنامه‌نویس",
+  "short_name": "Mahdi Net-Core",
+  "description": "وب‌سایت و رزومه تخصصی مهدی ترکمان پری؛ مهندس شبکه، متخصص VoIP و لینوکس، امنیت سایبری و توسعه‌دهنده نرم‌افزار.",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030f12",
+  "theme_color": "#00d9cc",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

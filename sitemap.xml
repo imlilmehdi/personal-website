@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mahditorkamanpari.ir/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mahditorkamanpari.ir/images/og-image.jpg</image:loc>
+      <image:title>مهدی ترکمان پری | مهندس شبکه، VoIP، امنیت و برنامه‌نویس</image:title>
+      <image:caption>کارت معرفی رسمی مهدی ترکمان پری - مهندس شبکه و توسعه‌دهنده نرم‌افزار</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mahditorkamanpari.ir/images/profilepic.webp</image:loc>
+      <image:title>تصویر پروفایل مهدی ترکمان پری</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,52 @@
+{
+  "hero_title": "مهدی ترکمان پری",
+  "hero_title_en": "Mahdi Torkaman Pari",
+  "hero_subtitle": "مهندس شبکه و زیرساخت | متخصص VoIP و لینوکس | توسعه‌دهنده وب و نرم‌افزار | علاقه‌مند به امنیت سایبری و هوش مصنوعی",
+  "hero_subtitle_en": "Network & Infrastructure Engineer | VoIP & Linux Specialist | Full-Stack Developer | Cybersecurity & AI Enthusiast",
+  "hero_badge_role": "زیرساخت شبکه، VoIP و امنیت",
+  "hero_badge_role_en": "Network, VoIP & Security",
+  "hero_badge_location": "تهران، ایران | آماده همکاری",
+  "hero_badge_location_en": "Tehran, Iran | Open to Collaborate",
+  "about_me": "من <strong>مهدی ترکمان پری</strong> هستم؛ مهندس شبکه و توسعه‌دهنده نرم‌افزار با تمرکز بر طراحی و امن‌سازی زیرساخت‌های شبکه، سیستم‌های VoIP، سرورهای لینوکس و ویندوز، رمزنگاری و اتوماسیون. به کدنویسی تمیز، محیط ترمینال، چالش‌های امنیت سایبری و پیوند دادن شبکه با هوش مصنوعی و برنامه‌نویسی مدرن علاقه دارم و آماده همکاری در پروژه‌های فنی و زیرساختی هستم.",
+  "about_me_en": "I am <strong>Mahdi Torkaman Pari</strong>; a Network Engineer and Software Developer focused on network infrastructure architecture, VoIP systems, Linux & Windows servers, applied cryptography, and automation. I enjoy clean code, terminal workflows, cybersecurity challenges, and bridging infrastructure engineering with modern software and AI.",
+  "metrics": {
+    "network_voip": {
+      "value": "Cisco / VoIP",
+      "title": "زیرساخت شبکه و ویپ",
+      "desc": "طراحی LAN/WAN، VLAN، VPN، روتینگ Cisco و MikroTik و مراکز تماس FreePBX و Issabel"
+    },
+    "security_crypto": {
+      "value": "AES / RSA",
+      "title": "امنیت شبکه و رمزنگاری",
+      "desc": "هاردنینگ فایروال و لینوکس، رمزنگاری هیبریدی چندلایه، استگانوگرافی و دفاع سایبری"
+    },
+    "servers_vm": {
+      "value": "Linux / AD",
+      "title": "مدیریت سرور و مجازی‌سازی",
+      "desc": "Windows Server، Active Directory، VMware، Docker، DNS، DHCP و سرور ایمیل"
+    },
+    "dev_ai": {
+      "value": "Python / AI",
+      "title": "توسعه نرم‌افزار و یادگیری ماشین",
+      "desc": "وب‌اپلیکیشن‌های تعاملی، اتوماسیون با پایتون، شبکه‌های عصبی و دیتابیس‌های رابطه‌ای"
+    }
+  },
+  "projects": {
+    "minimeet": "طراحی و توسعه اپلیکیشن کامل وب‌کنفرانس و کلاس مجازی با قابلیت احراز هویت کاربران، ساخت و عضویت در اتاق با لینک دعوت، اشتراک‌گذاری صفحه، وب‌کم، حالت تمام‌صفحه، چت زنده و پنل کنترل ادمین برای مدیریت شرکت‌کنندگان.",
+    "onion_crypto": "توسعه ابزار خط فرمان (CLI) با پایتون برای رمزنگاری هیبریدی چندلایه (Onion Encryption با فرمت .onion) با ترکیب RSA، AES-GCM، ChaCha20-Poly1305، اشتقاق کلید امن PBKDF2 و پنهان‌نگاری (Steganography).",
+    "winserver_lab": "پیاده‌سازی کامل محیط شبکه سازمانی با Windows Server 2019 و کلاینت‌ها در VMware شامل IP استاتیک، Active Directory Domain Services، DNS، DHCP، سیاست‌های گروهی، مجوزهای NTFS/Share و درایوهای شبکه ماندگار.",
+    "network_voip": "طراحی و پیکربندی زیرساخت‌های LAN/WAN، سناریوهای Routing & Switching، VLAN و VPN روی تجهیزات Cisco و MikroTik در کنار استقرار و مدیریت مراکز تلفن تحت شبکه با FreePBX، Issabel، داخلی‌های SIP، ترانک‌ها و ضبط مکالمات.",
+    "ai_ml": "توسعه و تحلیل مدل‌های شبکه عصبی با TensorFlow و Scikit-Learn جهت ارزیابی اثر عمق لایه‌ها و تعداد نورون‌ها بر دقت، Overfitting و Underfitting در کنار پیاده‌سازی و مقایسه کرنل‌های SVM و خوشه‌بندی K-Means.",
+    "medicallab_db": "طراحی و پیاده‌سازی پایگاه‌داده رابطه‌ای جامع در SQL Server شامل مدل‌سازی جداول نرمال‌شده، کوئری‌های چندجدولی (JOIN)، گزارش‌گیری مالی تجمیعی و پیاده‌سازی عملیات جبر رابطه‌ای."
+  },
+  "education_full": "دانشجوی علوم کامپیوتر و فناوری اطلاعات – دانشگاه شهید شمسی‌پور (Shahid Shamsipour University)",
+  "research_focus": "پژوهش و ارائه تخصصی در حوزه رمزنگاری ترکیبی، روش‌های دفاع در برابر حملات شکستن رمز با GPU، امن‌سازی زیرساخت شبکه و خودکارسازی فرآیندهای سیستمی.",
+  "languages": "• زبان فارسی: زبان مادری (Native)<br>• زبان انگلیسی: مسلط به متون فنی، مستندات شبکه و برنامه‌نویسی",
+  "interests": "امنیت سایبری و ترمینال لینوکس، کدنویسی و بازی‌سازی، طراحی دیجیتال و ادیت ویدیو، گیمینگ و دنیای سخت‌افزار.",
+  "contact": {
+    "email": "hello@example.com",
+    "telegram": "https://t.me/imlilmehdi",
+    "instagram": "https://instagram.com/maybelilmehdi",
+    "linkedin": "https://www.linkedin.com/in/mehdi-torkaman-pari-059478417"
+  }
+}

@@ -1,0 +1,1329 @@
+/* =======================================================
+   ROOT VARIABLES — TURQUOISE CYBER THEME (آبی فیروزه‌ای)
+======================================================= */
+:root {
+    --accent: #00d9cc;
+    --accent-bright: #2ef2e4;
+    --accent-soft: #00a89d;
+    --accent-deep: #007d75;
+    --accent-dim: rgba(0, 217, 204, 0.14);
+    --bg-dark: #030f12;
+    --bg-surface: #05181d;
+    --card-bg: rgba(4, 24, 29, 0.68);
+    --card-bg-hover: rgba(6, 36, 43, 0.86);
+    --border-color: rgba(0, 217, 204, 0.30);
+    --border-bright: rgba(46, 242, 228, 0.70);
+    --text-color: #f0fdfa;
+    --text-soft: #ccfbf1;
+    --text-muted: #99f6e4;
+    --shadow-glow: 0 0 14px rgba(0, 217, 204, 0.45);
+    --shadow-strong: 0 0 28px rgba(0, 217, 204, 0.72);
+    --radius: 14px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --container-width: 1240px;
+}
+
+/* =======================================================
+   RESET & BASE STYLES
+======================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(circle at top center, #062127 0%, #030f12 55%, #020a0d 100%);
+    background-attachment: fixed;
+    color: var(--text-color);
+    font-family: "Vazirmatn", "Fira Code", monospace, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.85;
+}
+
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* =======================================================
+   MATRIX BACKGROUND CANVAS
+======================================================= */
+#matrixCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.34;
+    pointer-events: none;
+}
+
+/* =======================================================
+   LOADER
+======================================================= */
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #020c0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    transition: opacity 0.55s ease, visibility 0.55s ease;
+}
+
+#loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.loader-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.loader-title {
+    color: var(--accent);
+    font-size: 1.35rem;
+    font-weight: 700;
+    font-family: "Fira Code", monospace;
+    margin-bottom: 24px;
+    text-shadow: var(--shadow-strong);
+    letter-spacing: 2px;
+}
+
+.loader-spinner {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 4px solid rgba(0, 217, 204, 0.16);
+    border-top-color: var(--accent-bright);
+    border-right-color: var(--accent-soft);
+    margin: 0 auto;
+    animation: spin 0.85s linear infinite;
+    box-shadow: var(--shadow-glow);
+}
+
+.loader-dots {
+    margin-top: 20px;
+    font-family: "Fira Code", monospace;
+    color: var(--text-soft);
+    font-size: 1.05rem;
+}
+
+.loader-dots span {
+    display: inline-block;
+    animation: loaderDotPulse 1.2s infinite ease-in-out;
+}
+.loader-dots span:nth-child(2) { animation-delay: 0.2s; }
+.loader-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+.loader-message {
+    margin-top: 14px;
+    color: var(--accent-soft);
+    font-family: "Fira Code", monospace;
+    font-size: 0.92rem;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes loaderDotPulse {
+    0%, 80%, 100% { opacity: 0.25; transform: translateY(0); }
+    40% { opacity: 1; transform: translateY(-3px); }
+}
+
+/* =======================================================
+   LANGUAGE SWITCHER
+======================================================= */
+.language-switcher {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 8px;
+    z-index: 9000;
+}
+
+.lang-btn {
+    background: rgba(3, 22, 27, 0.85);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    min-width: 46px;
+    min-height: 44px;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Fira Code", monospace;
+    font-weight: 700;
+    font-size: 0.92rem;
+    transition: var(--transition);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+    background: var(--accent);
+    color: #021013;
+    box-shadow: 0 0 16px rgba(0, 217, 204, 0.8);
+}
+
+/* =======================================================
+   MAIN CONTAINER
+======================================================= */
+#mainContent {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 30px 20px 100px;
+}
+
+/* =======================================================
+   HERO SECTION
+======================================================= */
+.hero {
+    text-align: center;
+    padding: 64px 20px 38px;
+}
+
+.hero-content {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.profile-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.profile-image {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 22px rgba(0, 217, 204, 0.52), 0 0 54px rgba(0, 217, 204, 0.22);
+    transition: var(--transition);
+    background: #021013;
+}
+
+.profile-image:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px rgba(46, 242, 228, 0.8), 0 0 70px rgba(0, 217, 204, 0.42);
+}
+
+/* Glitch Title */
+.glitch {
+    position: relative;
+    display: inline-block;
+    font-size: clamp(2.1rem, 5.4vw, 3.7rem);
+    font-weight: 900;
+    color: var(--accent);
+    text-shadow: 0 0 12px rgba(0, 217, 204, 0.65), 0 0 26px rgba(0, 217, 204, 0.35);
+    letter-spacing: -0.4px;
+    margin-bottom: 12px;
+}
+
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.glitch::before {
+    left: 2px;
+    color: #2ef2e4;
+    animation: glitchTop 2.6s infinite linear;
+}
+
+.glitch::after {
+    left: -2px;
+    color: #06b6d4;
+    animation: glitchBottom 2.1s infinite linear;
+}
+
+@keyframes glitchTop {
+    0%, 100% { clip-path: inset(0 0 95% 0); }
+    20% { clip-path: inset(15% 0 55% 0); }
+    40% { clip-path: inset(40% 0 30% 0); }
+    60% { clip-path: inset(70% 0 10% 0); }
+    80% { clip-path: inset(25% 0 50% 0); }
+}
+
+@keyframes glitchBottom {
+    0%, 100% { clip-path: inset(80% 0 5% 0); }
+    20% { clip-path: inset(50% 0 25% 0); }
+    40% { clip-path: inset(10% 0 65% 0); }
+    60% { clip-path: inset(60% 0 20% 0); }
+    80% { clip-path: inset(30% 0 45% 0); }
+}
+
+.hero-subtitle {
+    color: var(--text-soft);
+    font-size: 1.12rem;
+    font-weight: 500;
+    line-height: 1.9;
+    max-width: 900px;
+    margin: 14px auto 24px;
+}
+
+/* Quick Info Badges */
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.hero-badge-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 217, 204, 0.08);
+    border: 1px solid rgba(0, 217, 204, 0.28);
+    padding: 8px 16px;
+    border-radius: 22px;
+    font-size: 0.92rem;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.hero-badge-item:hover {
+    background: rgba(0, 217, 204, 0.18);
+    border-color: var(--accent-bright);
+    transform: translateY(-2px);
+    box-shadow: 0 0 14px rgba(0, 217, 204, 0.32);
+}
+
+.hero-badge-item i {
+    color: var(--accent-bright);
+}
+
+/* =======================================================
+   CARDS & SECTIONS
+======================================================= */
+.card {
+    background: var(--card-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    margin-bottom: 28px;
+    padding: 30px;
+    transition: var(--transition);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35), 0 0 15px rgba(0, 217, 204, 0.06);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42), 0 0 24px rgba(0, 217, 204, 0.20);
+    border-color: var(--border-bright);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    font-size: 1.36rem;
+    font-weight: 700;
+    color: var(--accent);
+    border-bottom: 1px solid rgba(0, 217, 204, 0.2);
+    padding-bottom: 12px;
+}
+
+.section-title i {
+    color: var(--accent-bright);
+    font-size: 1.28rem;
+    filter: drop-shadow(0 0 6px rgba(0, 217, 204, 0.65));
+}
+
+.section-content p {
+    margin-bottom: 14px;
+    color: var(--text-color);
+    font-size: 1.02rem;
+    line-height: 2;
+}
+
+.matrix-signature {
+    margin-top: 24px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(0, 217, 204, 0.28);
+    color: var(--accent-bright);
+    font-family: "Fira Code", monospace;
+    font-size: 0.92rem;
+    direction: ltr;
+    text-align: left;
+}
+
+/* =======================================================
+   METRICS & STATS DASHBOARD
+======================================================= */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.dashboard-card {
+    background: rgba(5, 28, 34, 0.62);
+    border: 1px solid rgba(0, 217, 204, 0.24);
+    border-radius: 14px;
+    padding: 24px 18px;
+    text-align: center;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 24px rgba(0, 217, 204, 0.34);
+    border-color: var(--accent-bright);
+    background: rgba(7, 38, 46, 0.8);
+}
+
+.dashboard-card i {
+    font-size: 2.15rem;
+    color: var(--accent-bright);
+    margin-bottom: 12px;
+    filter: drop-shadow(0 0 8px rgba(0, 217, 204, 0.45));
+}
+
+.dashboard-value {
+    font-family: "Fira Code", monospace;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 6px;
+    text-shadow: 0 0 10px rgba(0, 217, 204, 0.45);
+}
+
+.dashboard-card h3 {
+    color: #ffffff;
+    font-size: 1.02rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.dashboard-card span {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    line-height: 1.65;
+}
+
+/* =======================================================
+   TECHNICAL STACK
+======================================================= */
+.skills-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.skill-category-box {
+    background: rgba(4, 22, 27, 0.58);
+    border: 1px solid rgba(0, 217, 204, 0.22);
+    border-radius: 12px;
+    padding: 22px;
+    transition: var(--transition);
+}
+
+.skill-category-box:hover {
+    border-color: rgba(0, 217, 204, 0.48);
+    background: rgba(6, 30, 36, 0.74);
+}
+
+.skill-cat-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.skill-cat-header i {
+    font-size: 1.38rem;
+    color: var(--accent-bright);
+}
+
+.skill-cat-header h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.skill-items-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.skill-item-card {
+    background: rgba(5, 28, 34, 0.5);
+    border: 1px solid rgba(0, 217, 204, 0.18);
+    border-radius: 10px;
+    padding: 16px;
+    transition: var(--transition);
+}
+
+.skill-item-card:hover {
+    border-color: var(--accent);
+    background: rgba(7, 38, 46, 0.72);
+    transform: translateY(-3px);
+    box-shadow: 0 0 14px rgba(0, 217, 204, 0.22);
+}
+
+.skill-item-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.skill-item-title i {
+    color: var(--accent-bright);
+    font-size: 0.95rem;
+}
+
+.skill-item-desc {
+    color: #cffafe;
+    font-size: 0.92rem;
+    line-height: 1.85;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.tech-tag {
+    background: rgba(0, 217, 204, 0.10);
+    border: 1px solid rgba(0, 217, 204, 0.30);
+    color: #99f6e4;
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-family: "Fira Code", monospace;
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+/* =======================================================
+   PROJECTS SECTION
+======================================================= */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: rgba(5, 28, 34, 0.58);
+    border: 1px solid rgba(0, 217, 204, 0.24);
+    border-radius: 14px;
+    padding: 24px;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--accent-bright), var(--accent-soft));
+    opacity: 0.7;
+    transition: var(--transition);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-bright);
+    background: rgba(7, 38, 46, 0.78);
+    box-shadow: 0 0 24px rgba(0, 217, 204, 0.25);
+}
+
+.project-card:hover::before {
+    opacity: 1;
+    box-shadow: 0 0 12px var(--accent-bright);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.project-title {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--accent-bright);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-title i {
+    font-size: 1.12rem;
+}
+
+.project-status-badge {
+    background: rgba(0, 217, 204, 0.14);
+    border: 1px solid var(--accent);
+    color: var(--accent-bright);
+    font-size: 0.74rem;
+    font-family: "Fira Code", monospace;
+    padding: 3px 9px;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+.project-desc {
+    color: #e0f7fa;
+    font-size: 0.94rem;
+    line-height: 1.85;
+    margin-bottom: 16px;
+}
+
+.project-techs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(0, 217, 204, 0.18);
+}
+
+/* =======================================================
+   EDUCATION & PERSONAL INTERESTS
+======================================================= */
+.two-col-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.info-item-block {
+    background: rgba(4, 24, 30, 0.45);
+    border: 1px solid rgba(0, 217, 204, 0.22);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.info-item-block:last-child {
+    margin-bottom: 0;
+}
+
+.info-item-block h4 {
+    color: var(--accent-bright);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-item-block p {
+    color: var(--text-soft);
+    font-size: 0.94rem;
+    line-height: 1.85;
+}
+
+.interests-tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.interest-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 217, 204, 0.08);
+    border: 1px solid rgba(0, 217, 204, 0.28);
+    color: var(--text-color);
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.interest-pill:hover {
+    background: rgba(0, 217, 204, 0.18);
+    border-color: var(--accent-bright);
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(0, 217, 204, 0.3);
+}
+
+.interest-pill i {
+    color: var(--accent-bright);
+}
+
+/* =======================================================
+   INTERACTIVE LINUX & NETWORK TERMINAL CONSOLE
+======================================================= */
+.terminal {
+    background: #020c10;
+    border: 1.5px solid var(--accent);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 24px rgba(0, 217, 204, 0.18);
+}
+
+.terminal-header {
+    background: rgba(0, 217, 204, 0.10);
+    border-bottom: 1px solid rgba(0, 217, 204, 0.26);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+    direction: ltr;
+}
+
+.terminal-header-title {
+    font-family: "Fira Code", monospace;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-left: 10px;
+}
+
+.terminal-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot-red { background: #ff5f56; }
+.dot-yellow { background: #ffbd2e; }
+.dot-green { background: #27c93f; }
+
+.terminal-screen {
+    height: 300px;
+    overflow-y: auto;
+    padding: 18px 20px;
+    font-family: "Fira Code", monospace;
+    font-size: 0.9rem;
+    line-height: 1.85;
+    cursor: text;
+    direction: ltr;
+    text-align: left;
+}
+
+.terminal-screen::-webkit-scrollbar {
+    width: 8px;
+}
+
+.terminal-screen::-webkit-scrollbar-thumb {
+    background: rgba(0, 217, 204, 0.36);
+    border-radius: 4px;
+}
+
+.terminal-history {
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: #ccfbf1;
+    margin-bottom: 6px;
+}
+
+.terminal-prompt-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    direction: ltr;
+}
+
+.terminal-prompt-user {
+    color: var(--accent-bright);
+    font-weight: 700;
+    white-space: nowrap;
+    user-select: none;
+    font-family: "Fira Code", monospace;
+}
+
+.terminal-input-field {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-family: "Fira Code", monospace;
+    font-size: 0.9rem;
+    caret-color: var(--accent-bright);
+    padding: 0;
+    margin: 0;
+    direction: ltr !important;
+    text-align: left !important;
+}
+
+/* =======================================================
+   CONTACT FORM
+======================================================= */
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+#contactForm input,
+#contactForm textarea,
+#contactForm select {
+    width: 100%;
+    background: rgba(2, 16, 20, 0.84);
+    color: #ffffff;
+    border: 1px solid rgba(0, 217, 204, 0.55);
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 0.96rem;
+    outline: none;
+    transition: var(--transition);
+}
+
+#contactForm select option {
+    background: #04191f;
+    color: #f0fdfa;
+}
+
+#contactForm input:focus-visible,
+#contactForm textarea:focus-visible,
+#contactForm select:focus-visible {
+    box-shadow: 0 0 18px rgba(0, 217, 204, 0.42);
+    border-color: var(--accent-bright);
+    background: rgba(4, 24, 30, 0.95);
+}
+
+#contactForm textarea {
+    resize: vertical;
+    min-height: 155px;
+}
+
+#contactForm button {
+    background: rgba(0, 217, 204, 0.08);
+    color: var(--accent-bright);
+    border: 1.5px solid var(--accent);
+    padding: 15px;
+    min-height: 52px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1.03rem;
+    font-weight: 700;
+    transition: var(--transition);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#contactForm button:hover:not(:disabled) {
+    background: var(--accent);
+    color: #021013;
+    box-shadow: 0 0 24px rgba(0, 217, 204, 0.55);
+}
+
+#contactForm button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+#formStatus {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 0.96rem;
+    font-family: "Vazirmatn", "Fira Code", monospace;
+    min-height: 24px;
+}
+
+/* =======================================================
+   CONTACT LINKS
+======================================================= */
+.contact-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--accent-bright);
+    background: rgba(4, 24, 30, 0.5);
+    border: 1px solid rgba(0, 217, 204, 0.34);
+    border-radius: 10px;
+    padding: 12px 22px;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.contact-link i {
+    font-size: 1.22rem;
+}
+
+.contact-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(0, 217, 204, 0.42);
+    border-color: var(--accent-bright);
+    background: rgba(0, 217, 204, 0.14);
+    color: #ffffff;
+}
+
+/* =======================================================
+   FOOTER
+======================================================= */
+.footer {
+    max-width: var(--container-width);
+    margin: 20px auto 0;
+    padding: 24px 20px 90px;
+    border-top: 1px solid rgba(0, 217, 204, 0.20);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: #94a3b8;
+    font-size: 0.92rem;
+}
+
+.footer-left,
+.footer-right {
+    font-family: "Fira Code", "Vazirmatn", monospace;
+}
+
+.footer-right {
+    color: var(--accent);
+}
+
+#footer-ip {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* =======================================================
+   ASTRO AI WIDGET (TURQUOISE EDITION)
+======================================================= */
+#astro-widget-container {
+    position: fixed;
+    bottom: 12px;
+    left: 20px;
+    z-index: 9500;
+    user-select: none;
+    pointer-events: none;
+    width: calc(100vw - 40px);
+    height: 75px;
+}
+
+#astro-bot {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 56px;
+    height: 70px;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: left 4s linear, transform 0.25s ease;
+    filter: drop-shadow(0 6px 14px rgba(0, 217, 204, 0.48));
+}
+
+#astro-bot:hover {
+    transform: scale(1.12);
+    filter: drop-shadow(0 8px 20px rgba(46, 242, 228, 0.78));
+}
+
+#astro-bot.face-left .astro-svg {
+    transform: scaleX(-1);
+}
+
+.astro-svg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease;
+    overflow: visible;
+}
+
+#astro-bot.breathing .astro-body-group {
+    animation: astroBreathe 2s ease-in-out infinite;
+}
+
+#astro-bot.running .astro-body-group {
+    animation: astroRunBob 0.35s ease-in-out infinite alternate;
+}
+
+#astro-bot.running .leg-left {
+    animation: astroLegLeft 0.35s ease-in-out infinite alternate;
+    transform-origin: 32px 72px;
+}
+
+#astro-bot.running .leg-right {
+    animation: astroLegRight 0.35s ease-in-out infinite alternate;
+    transform-origin: 48px 72px;
+}
+
+#astro-bot.running .arm-left {
+    animation: astroArmLeft 0.35s ease-in-out infinite alternate;
+    transform-origin: 22px 52px;
+}
+
+#astro-bot.running .arm-right {
+    animation: astroArmRight 0.35s ease-in-out infinite alternate;
+    transform-origin: 58px 52px;
+}
+
+.digital-eye {
+    animation: astroBlink 4s infinite;
+    transform-origin: center;
+}
+
+@keyframes astroBreathe {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-4px) scale(1.03); }
+}
+@keyframes astroRunBob {
+    0% { transform: translateY(0) rotate(4deg); }
+    100% { transform: translateY(-6px) rotate(8deg); }
+}
+@keyframes astroLegLeft {
+    0% { transform: rotate(-28deg); }
+    100% { transform: rotate(28deg); }
+}
+@keyframes astroLegRight {
+    0% { transform: rotate(28deg); }
+    100% { transform: rotate(-28deg); }
+}
+@keyframes astroArmLeft {
+    0% { transform: rotate(25deg); }
+    100% { transform: rotate(-25deg); }
+}
+@keyframes astroArmRight {
+    0% { transform: rotate(-25deg); }
+    100% { transform: rotate(25deg); }
+}
+@keyframes astroBlink {
+    0%, 92%, 98%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(0.1); }
+}
+
+#astro-chat-modal {
+    position: fixed;
+    bottom: 95px;
+    right: 25px;
+    width: 365px;
+    max-width: calc(100vw - 30px);
+    height: 500px;
+    max-height: calc(100vh - 120px);
+    background: rgba(3, 18, 22, 0.96);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.65), 0 0 28px rgba(0, 217, 204, 0.28);
+    border: 1.5px solid rgba(0, 217, 204, 0.42);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 10000;
+    font-family: "Vazirmatn", "Fira Code", Tahoma, sans-serif;
+}
+
+#astro-chat-modal.open {
+    display: flex;
+    animation: chatPop 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes chatPop {
+    from { opacity: 0; transform: translateY(20px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.astro-chat-header {
+    background: linear-gradient(135deg, #008b82, #00d9cc);
+    color: #021417;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 800;
+    font-size: 13.5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.astro-chat-close {
+    background: rgba(2, 20, 23, 0.22);
+    border: none;
+    color: #021417;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+}
+
+.astro-chat-close:hover {
+    background: rgba(2, 20, 23, 0.38);
+}
+
+.astro-quick-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 9px 12px;
+    background: rgba(3, 22, 27, 0.92);
+    border-bottom: 1px solid rgba(0, 217, 204, 0.16);
+}
+
+.astro-chip {
+    background: rgba(0, 217, 204, 0.10);
+    border: 1px solid rgba(0, 217, 204, 0.30);
+    color: #ccfbf1;
+    border-radius: 14px;
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.astro-chip:hover {
+    background: var(--accent);
+    color: #021417;
+}
+
+.astro-chat-messages {
+    flex: 1;
+    padding: 14px;
+    overflow-y: auto;
+    background: rgba(2, 13, 16, 0.88);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.astro-chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.astro-chat-messages::-webkit-scrollbar-thumb {
+    background: rgba(0, 217, 204, 0.35);
+    border-radius: 3px;
+}
+
+.astro-msg {
+    max-width: 85%;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 13px;
+    line-height: 1.7;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.astro-msg.bot {
+    background: rgba(8, 36, 43, 0.95);
+    color: #e6fffa;
+    align-self: flex-start;
+    border-bottom-right-radius: 4px;
+    border: 1px solid rgba(0, 217, 204, 0.25);
+}
+
+.astro-msg.user {
+    background: linear-gradient(135deg, #009c93, #00d9cc);
+    color: #021417;
+    font-weight: 600;
+    align-self: flex-end;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 217, 204, 0.32);
+}
+
+.astro-chat-input-area {
+    display: flex;
+    padding: 10px 12px;
+    background: rgba(3, 18, 22, 0.98);
+    border-top: 1px solid rgba(0, 217, 204, 0.24);
+    gap: 8px;
+}
+
+.astro-chat-input-area input {
+    flex: 1;
+    background: rgba(6, 30, 36, 0.9);
+    border: 1px solid rgba(0, 217, 204, 0.32);
+    border-radius: 12px;
+    padding: 9px 13px;
+    font-size: 13px;
+    color: #ffffff;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.astro-chat-input-area input:focus {
+    border-color: var(--accent-bright);
+    box-shadow: 0 0 10px rgba(0, 217, 204, 0.42);
+}
+
+.astro-chat-input-area button {
+    background: linear-gradient(135deg, #009c93, #00d9cc);
+    color: #021417;
+    border: none;
+    border-radius: 12px;
+    padding: 0 16px;
+    cursor: pointer;
+    font-weight: 800;
+    font-family: inherit;
+    font-size: 13px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.astro-chat-input-area button:hover:not(:disabled) {
+    box-shadow: 0 0 14px rgba(0, 217, 204, 0.55);
+    transform: scale(1.03);
+}
+
+/* =======================================================
+   RTL / LTR MODES & INPUT DIRECTIONS
+======================================================= */
+html[dir="ltr"] body {
+    direction: ltr;
+    text-align: left;
+    font-family: "Fira Code", "Vazirmatn", monospace, sans-serif;
+}
+
+html[dir="ltr"] .project-card::before {
+    left: 0;
+    right: auto;
+}
+
+html[dir="ltr"] input,
+html[dir="ltr"] textarea,
+html[dir="ltr"] select {
+    direction: ltr;
+    text-align: left;
+}
+
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+    font-family: "Vazirmatn", "Fira Code", sans-serif;
+}
+
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] select {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Always LTR for phone, email & terminal */
+#contactForm input[type="tel"],
+#contactForm input[type="email"] {
+    direction: ltr;
+    text-align: left;
+}
+
+/* =======================================================
+   RESPONSIVE DESIGN
+======================================================= */
+@media (max-width: 1024px) {
+    .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+    .projects-grid { grid-template-columns: 1fr; }
+    .skill-items-grid { grid-template-columns: 1fr; }
+    .two-col-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+    #mainContent { padding: 20px 14px 80px; }
+    .hero { padding: 48px 10px 24px; }
+    .hero-subtitle { font-size: 0.98rem; }
+    .profile-image { width: 142px; height: 142px; }
+    .card { padding: 20px 16px; }
+    .section-title { font-size: 1.16rem; }
+    .dashboard-grid { grid-template-columns: 1fr; gap: 14px; }
+    .form-row { grid-template-columns: 1fr; }
+    .contact-links { flex-direction: column; }
+    .contact-link { width: 100%; justify-content: center; }
+    .footer { flex-direction: column; text-align: center; }
+    .language-switcher { top: 12px; left: 12px; }
+    .lang-btn { min-width: 44px; min-height: 44px; padding: 6px 12px; font-size: 0.86rem; }
+}
+
+@media (max-width: 600px) {
+    #astro-widget-container {
+        bottom: 8px;
+        left: 10px;
+        width: calc(100vw - 20px);
+        height: 60px;
+    }
+    #astro-bot {
+        width: 46px;
+        height: 58px;
+    }
+    #astro-chat-modal {
+        right: 12px;
+        left: 12px;
+        width: auto;
+        bottom: 72px;
+        height: 68vh;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

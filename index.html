@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title id="pageTitle">مهدی ترکمان پری | مهندس شبکه، VoIP، امنیت سایبری و برنامه‌نویس</title>
+    <meta id="pageDescription" name="description" content="وب‌سایت رسمی و رزومه تخصصی مهدی ترکمان پری؛ مهندس شبکه و زیرساخت (Cisco و MikroTik)، متخصص VoIP (FreePBX و Issabel)، سرورهای لینوکس و ویندوز، امنیت سایبری، رمزنگاری و توسعه نرم‌افزار در تهران.">
+    <meta name="keywords" content="مهدی ترکمان پری, Mahdi Torkaman Pari, Mehdi Torkaman Pari, مهندس شبکه, متخصص VoIP, سیسکو, میکروتیک, FreePBX, Issabel, امنیت شبکه, رمزنگاری, برنامه‌نویس پایتون, لینوکس, Windows Server, VMware">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="مهدی ترکمان پری | Mahdi Torkaman Pari">
+    <meta name="theme-color" content="#00d9cc">
+
+    <!-- Canonical & Hreflang & RSS Feed -->
+    <link rel="canonical" href="https://mahditorkamanpari.ir/">
+    <link rel="alternate" hreflang="fa-IR" href="https://mahditorkamanpari.ir/">
+    <link rel="alternate" hreflang="en" href="https://mahditorkamanpari.ir/">
+    <link rel="alternate" hreflang="x-default" href="https://mahditorkamanpari.ir/">
+    <link rel="alternate" type="application/rss+xml" title="فید رسمی مهدی ترکمان پری" href="https://mahditorkamanpari.ir/feed.xml">
+
+    <!-- Brand Favicon & App Icons (Custom M_ Turquoise Monogram — No Personal Photo) -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Open Graph (Telegram, LinkedIn, Facebook, Google Discover) -->
+    <meta property="og:title" content="مهدی ترکمان پری | مهندس شبکه، VoIP، امنیت سایبری و برنامه‌نویس">
+    <meta property="og:description" content="وب‌سایت رسمی مهدی ترکمان پری؛ طراحی زیرساخت شبکه Cisco/MikroTik، راه‌اندازی VoIP، سرور لینوکس و ویندوز، رمزنگاری و توسعه نرم‌افزار.">
+    <meta property="og:type" content="profile">
+    <meta property="profile:first_name" content="Mahdi">
+    <meta property="profile:last_name" content="Torkaman Pari">
+    <meta property="og:url" content="https://mahditorkamanpari.ir/">
+    <meta property="og:image" content="https://mahditorkamanpari.ir/images/og-image.jpg">
+    <meta property="og:image:secure_url" content="https://mahditorkamanpari.ir/images/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="مهدی ترکمان پری - مهندس شبکه، VoIP و برنامه‌نویس">
+    <meta property="og:site_name" content="مهدی ترکمان پری | Mahdi Torkaman Pari">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مهدی ترکمان پری | مهندس شبکه، VoIP و برنامه‌نویس">
+    <meta name="twitter:description" content="مهندس شبکه و زیرساخت، متخصص VoIP و لینوکس، امنیت سایبری و توسعه‌دهنده نرم‌افزار.">
+    <meta name="twitter:image" content="https://mahditorkamanpari.ir/images/og-image.jpg">
+    <meta name="twitter:image:alt" content="Mahdi Torkaman Pari - Network Engineer &amp; Developer">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css?v=20261224-3">
+
+    <!-- Rich Structured Data (ProfilePage + Person + WebSite + Services + FAQ) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://mahditorkamanpari.ir/#website",
+                "url": "https://mahditorkamanpari.ir/",
+                "name": "مهدی ترکمان پری | مهندس شبکه و برنامه‌نویس",
+                "alternateName": ["Mahdi Torkaman Pari", "Mehdi Torkaman Pari"],
+                "inLanguage": ["fa-IR", "en-US"],
+                "publisher": { "@id": "https://mahditorkamanpari.ir/#person" }
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://mahditorkamanpari.ir/#profilepage",
+                "url": "https://mahditorkamanpari.ir/",
+                "name": "رزومه و وب‌سایت رسمی مهدی ترکمان پری",
+                "dateCreated": "2026-07-31T00:00:00+03:30",
+                "dateModified": "2026-12-24T22:00:00+03:30",
+                "inLanguage": "fa-IR",
+                "isPartOf": { "@id": "https://mahditorkamanpari.ir/#website" },
+                "mainEntity": { "@id": "https://mahditorkamanpari.ir/#person" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://mahditorkamanpari.ir/#person",
+                "name": "مهدی ترکمان پری",
+                "alternateName": ["Mahdi Torkaman Pari", "Mehdi Torkaman Pari"],
+                "url": "https://mahditorkamanpari.ir/",
+                "image": {
+                    "@type": "ImageObject",
+                    "url": "https://mahditorkamanpari.ir/images/profilepic.jpeg",
+                    "width": 600,
+                    "height": 600
+                },
+                "jobTitle": "مهندس شبکه، متخصص VoIP و برنامه‌نویس",
+                "description": "مهندس شبکه و توسعه‌دهنده نرم‌افزار با تخصص در زیرساخت Cisco و MikroTik، سیستم‌های VoIP، سرورهای لینوکس و ویندوز، رمزنگاری و امنیت سایبری.",
+                "email": "mailto:hello@example.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Tehran",
+                    "addressCountry": "IR"
+                },
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "دانشگاه شهید شمسی‌پور (Shahid Shamsipour University)"
+                },
+                "knowsAbout": [
+                    "Network Infrastructure",
+                    "Cisco Routing and Switching",
+                    "MikroTik",
+                    "VoIP",
+                    "FreePBX",
+                    "Issabel",
+                    "Asterisk",
+                    "Linux Server Administration",
+                    "Windows Server & Active Directory",
+                    "VMware Virtualization",
+                    "Cybersecurity",
+                    "Hybrid Cryptography",
+                    "Python",
+                    "JavaScript",
+                    "SQL Server",
+                    "Machine Learning"
+                ],
+                "sameAs": [
+                    "https://www.linkedin.com/in/mehdi-torkaman-pari-059478417",
+                    "https://t.me/imlilmehdi",
+                    "https://instagram.com/maybelilmehdi"
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://mahditorkamanpari.ir/#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "تخصص‌های اصلی مهدی ترکمان پری چیست؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "مهدی ترکمان پری در زمینه طراحی و پیاده‌سازی زیرساخت شبکه (Cisco و MikroTik)، راه‌اندازی سیستم‌های تلفنی VoIP (FreePBX، Issabel و Asterisk)، مدیریت سرورهای لینوکس و ویندوز (Active Directory و VMware)، امنیت شبکه و رمزنگاری و توسعه نرم‌افزار با Python، JavaScript و PHP فعالیت می‌کند."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "چگونه می‌توان برای مشاوره شبکه یا همکاری با مهدی ترکمان پری ارتباط گرفت؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "از طریق فرم درخواست تماس در همین وب‌سایت، ایمیل hello@example.com، تلگرام @imlilmehdi یا پروفایل لینکدین می‌توانید مستقیم در ارتباط باشید."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- LANGUAGE SWITCHER -->
+    <!-- ================================================= -->
+    <nav class="language-switcher" aria-label="Language selection">
+        <button id="faBtn" class="lang-btn active" type="button" title="فارسی">FA</button>
+        <button id="enBtn" class="lang-btn" type="button" title="English">EN</button>
+    </nav>
+
+    <!-- ================================================= -->
+    <!-- MATRIX CANVAS BACKGROUND -->
+    <!-- ================================================= -->
+    <canvas id="matrixCanvas"></canvas>
+
+    <!-- ================================================= -->
+    <!-- LOADER -->
+    <!-- ================================================= -->
+    <div id="loader">
+        <div class="loader-container">
+            <div class="loader-title">[ INITIALIZING NET-CORE ]</div>
+            <div class="loader-spinner"></div>
+            <div class="loader-dots">
+                Loading Systems<span>.</span><span>.</span><span>.</span>
+            </div>
+            <div class="loader-message">&gt;_ establishing encrypted link...</div>
+        </div>
+    </div>
+
+    <!-- ================================================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ================================================= -->
+    <main id="mainContent">
+
+        <!-- HERO HEADER -->
+        <header class="hero">
+            <div class="hero-content">
+                <div class="profile-wrapper">
+                    <picture>
+                        <source srcset="./images/profilepic.webp" type="image/webp">
+                        <img src="./images/profilepic.jpeg" alt="مهدی ترکمان پری - مهندس شبکه و برنامه‌نویس" class="profile-image" width="175" height="175" decoding="async" fetchpriority="high">
+                    </picture>
+                </div>
+
+                <h1 class="glitch" data-text="مهدی ترکمان پری" data-text-fa="مهدی ترکمان پری" data-text-en="Mahdi Torkaman Pari">
+                    مهدی ترکمان پری
+                </h1>
+
+                <p id="heroSubtitle" class="hero-subtitle"
+                   data-fa="مهندس شبکه و زیرساخت | متخصص VoIP و لینوکس | توسعه‌دهنده وب و نرم‌افزار | علاقه‌مند به امنیت سایبری و هوش مصنوعی"
+                   data-en="Network &amp; Infrastructure Engineer | VoIP &amp; Linux Specialist | Full-Stack Developer | Cybersecurity &amp; AI Enthusiast">
+                    مهندس شبکه و زیرساخت | متخصص VoIP و لینوکس | توسعه‌دهنده وب و نرم‌افزار | علاقه‌مند به امنیت سایبری و هوش مصنوعی
+                </p>
+
+                <!-- Quick info badges -->
+                <div class="hero-badges">
+                    <span class="hero-badge-item">
+                        <i class="fas fa-shield-halved"></i>
+                        <span id="heroBadgeRole" data-fa="زیرساخت شبکه، VoIP و امنیت" data-en="Network, VoIP &amp; Security">
+                            زیرساخت شبکه، VoIP و امنیت
+                        </span>
+                    </span>
+                    <span class="hero-badge-item">
+                        <i class="fas fa-location-dot"></i>
+                        <span id="heroBadgeLocation" data-fa="تهران، ایران | آماده همکاری" data-en="Tehran, Iran | Open to Collaborate">
+                            تهران، ایران | آماده همکاری
+                        </span>
+                    </span>
+                    <a href="mailto:hello@example.com" class="hero-badge-item hero-badge-link">
+                        <i class="fas fa-envelope"></i>
+                        <span id="heroEmail">hello@example.com</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ================================================= -->
+        <!-- ABOUT ME -->
+        <!-- ================================================= -->
+        <section id="about" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-user-secret"></i>
+                <span data-fa="درباره من" data-en="About Me">درباره من</span>
+            </h2>
+
+            <div class="section-content">
+                <p id="aboutMeText"
+                   data-fa="من <strong>مهدی ترکمان پری</strong> هستم؛ مهندس شبکه و توسعه‌دهنده نرم‌افزار با تمرکز بر طراحی و امن‌سازی زیرساخت‌های شبکه، سیستم‌های VoIP، سرورهای لینوکس و ویندوز، رمزنگاری و اتوماسیون. به کدنویسی تمیز، محیط ترمینال، چالش‌های امنیت سایبری و پیوند دادن شبکه با هوش مصنوعی و برنامه‌نویسی مدرن علاقه دارم و آماده همکاری در پروژه‌های فنی و زیرساختی هستم."
+                   data-en="I am <strong>Mahdi Torkaman Pari</strong>; a Network Engineer and Software Developer focused on network infrastructure architecture, VoIP systems, Linux &amp; Windows servers, applied cryptography, and automation. I enjoy clean code, terminal workflows, cybersecurity challenges, and bridging infrastructure engineering with modern software and AI.">
+                    من <strong>مهدی ترکمان پری</strong> هستم؛ مهندس شبکه و توسعه‌دهنده نرم‌افزار با تمرکز بر طراحی و امن‌سازی زیرساخت‌های شبکه، سیستم‌های VoIP، سرورهای لینوکس و ویندوز، رمزنگاری و اتوماسیون. به کدنویسی تمیز، محیط ترمینال، چالش‌های امنیت سایبری و پیوند دادن شبکه با هوش مصنوعی و برنامه‌نویسی مدرن علاقه دارم و آماده همکاری در پروژه‌های فنی و زیرساختی هستم.
+                </p>
+
+                <div class="matrix-signature" dir="ltr">
+                    &gt;_ mahdi@net-core | Infrastructure, Security &amp; Code | Turquoise Mode Active
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- OPERATIONAL DASHBOARD & KEY METRICS -->
+        <!-- ================================================= -->
+        <section id="dashboard" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-chart-line"></i>
+                <span data-fa="داشبورد تخصصی و حوزه‌های کلیدی" data-en="Operational Dashboard &amp; Core Pillars">داشبورد تخصصی و حوزه‌های کلیدی</span>
+            </h2>
+
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <i class="fas fa-network-wired"></i>
+                    <div id="metricNetVal" class="dashboard-value">Cisco / VoIP</div>
+                    <h3 data-fa="زیرساخت شبکه و ویپ" data-en="Network &amp; VoIP">زیرساخت شبکه و ویپ</h3>
+                    <span id="metricNetDesc"
+                          data-fa="طراحی LAN/WAN، VLAN، VPN، روتینگ Cisco و MikroTik و مراکز تماس FreePBX و Issabel"
+                          data-en="LAN/WAN design, VLAN, VPN, Cisco &amp; MikroTik routing, plus FreePBX &amp; Issabel telephony">
+                        طراحی LAN/WAN، VLAN، VPN، روتینگ Cisco و MikroTik و مراکز تماس FreePBX و Issabel
+                    </span>
+                </div>
+
+                <div class="dashboard-card">
+                    <i class="fas fa-shield-halved"></i>
+                    <div id="metricSecVal" class="dashboard-value">AES / RSA</div>
+                    <h3 data-fa="امنیت شبکه و رمزنگاری" data-en="Security &amp; Cryptography">امنیت شبکه و رمزنگاری</h3>
+                    <span id="metricSecDesc"
+                          data-fa="هاردنینگ فایروال و لینوکس، رمزنگاری هیبریدی چندلایه، استگانوگرافی و دفاع سایبری"
+                          data-en="Firewall &amp; Linux hardening, layered hybrid encryption, steganography and cyber defense">
+                        هاردنینگ فایروال و لینوکس، رمزنگاری هیبریدی چندلایه، استگانوگرافی و دفاع سایبری
+                    </span>
+                </div>
+
+                <div class="dashboard-card">
+                    <i class="fas fa-server"></i>
+                    <div id="metricSrvVal" class="dashboard-value">Linux / AD</div>
+                    <h3 data-fa="مدیریت سرور و مجازی‌سازی" data-en="Servers &amp; Virtualization">مدیریت سرور و مجازی‌سازی</h3>
+                    <span id="metricSrvDesc"
+                          data-fa="Windows Server، Active Directory، VMware، Docker، DNS، DHCP و سرور ایمیل"
+                          data-en="Windows Server, Active Directory, VMware, Docker, DNS, DHCP and Mail Servers">
+                        Windows Server، Active Directory، VMware، Docker، DNS، DHCP و سرور ایمیل
+                    </span>
+                </div>
+
+                <div class="dashboard-card">
+                    <i class="fas fa-code"></i>
+                    <div id="metricDevVal" class="dashboard-value">Python / AI</div>
+                    <h3 data-fa="توسعه نرم‌افزار و یادگیری ماشین" data-en="Software Dev &amp; AI/ML">توسعه نرم‌افزار و یادگیری ماشین</h3>
+                    <span id="metricDevDesc"
+                          data-fa="وب‌اپلیکیشن‌های تعاملی، اتوماسیون با پایتون، شبکه‌های عصبی و دیتابیس‌های رابطه‌ای"
+                          data-en="Interactive web apps, Python automation, neural networks and relational databases">
+                        وب‌اپلیکیشن‌های تعاملی، اتوماسیون با پایتون، شبکه‌های عصبی و دیتابیس‌های رابطه‌ای
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- TECHNICAL STACK (SKILLS CATEGORIES) -->
+        <!-- ================================================= -->
+        <section id="skills" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-microchip"></i>
+                <span data-fa="مهارت‌های تخصصی (Technical Stack)" data-en="Technical Stack">مهارت‌های تخصصی (Technical Stack)</span>
+            </h2>
+
+            <div class="skills-categories">
+
+                <!-- 1. Network Infrastructure & VoIP -->
+                <div class="skill-category-box">
+                    <div class="skill-cat-header">
+                        <i class="fas fa-network-wired"></i>
+                        <h3 data-fa="زیرساخت شبکه و سیستم‌های تلفنی (Network &amp; VoIP)" data-en="Network Infrastructure &amp; VoIP">
+                            زیرساخت شبکه و سیستم‌های تلفنی (Network &amp; VoIP)
+                        </h3>
+                    </div>
+                    <div class="skill-items-grid">
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fas fa-route"></i>
+                                <span data-fa="طراحی زیرساخت، Routing &amp; Switching" data-en="Infrastructure, Routing &amp; Switching">طراحی زیرساخت، Routing &amp; Switching</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="طراحی و پیاده‌سازی شبکه‌های LAN/WAN، پیکربندی تجهیزات Cisco و MikroTik، تفکیک ترافیک با VLAN، تانل‌های VPN، مدیریت DHCP، DNS و عیب‌یابی پیشرفته شبکه."
+                               data-en="Design and deployment of LAN/WAN networks, Cisco &amp; MikroTik configuration, VLAN segmentation, VPN tunneling, DHCP/DNS administration, and advanced troubleshooting.">
+                                طراحی و پیاده‌سازی شبکه‌های LAN/WAN، پیکربندی تجهیزات Cisco و MikroTik، تفکیک ترافیک با VLAN، تانل‌های VPN، مدیریت DHCP، DNS و عیب‌یابی پیشرفته شبکه.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">Cisco</span>
+                                <span class="tech-tag">MikroTik</span>
+                                <span class="tech-tag">VLAN / VPN</span>
+                                <span class="tech-tag">Routing &amp; Switching</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fas fa-phone-volume"></i>
+                                <span data-fa="سیستم‌های VoIP و مراکز تماس" data-en="VoIP &amp; Call Center Solutions">سیستم‌های VoIP و مراکز تماس</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="راه‌اندازی و مدیریت سرورهای FreePBX، Issabel و Asterisk، تعریف داخلی‌های SIP، اتصال SIP Trunk، تنظیم صف تماس و منوی صوتی (IVR) و ضبط مکالمات."
+                               data-en="Deployment and administration of FreePBX, Issabel, and Asterisk servers, SIP extensions, SIP trunks, call queues, IVR routing, and call recording.">
+                                راه‌اندازی و مدیریت سرورهای FreePBX، Issabel و Asterisk، تعریف داخلی‌های SIP، اتصال SIP Trunk، تنظیم صف تماس و منوی صوتی (IVR) و ضبط مکالمات.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">FreePBX</span>
+                                <span class="tech-tag">Issabel</span>
+                                <span class="tech-tag">Asterisk</span>
+                                <span class="tech-tag">SIP Trunks</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Servers, Linux & Virtualization -->
+                <div class="skill-category-box">
+                    <div class="skill-cat-header">
+                        <i class="fas fa-server"></i>
+                        <h3 data-fa="مدیریت سرور، لینوکس و مجازی‌سازی (Servers, Linux &amp; Cloud)" data-en="Servers, Linux &amp; Virtualization">
+                            مدیریت سرور، لینوکس و مجازی‌سازی (Servers, Linux &amp; Cloud)
+                        </h3>
+                    </div>
+                    <div class="skill-items-grid">
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fab fa-linux"></i>
+                                <span data-fa="سرورهای لینوکس، داکر و زیرساخت ابری" data-en="Linux Servers, Docker &amp; Cloud">سرورهای لینوکس، داکر و زیرساخت ابری</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="مدیریت سرورهای لینوکسی، کانتینرسازی با Docker، راه‌اندازی Mail Server، مانیتورینگ سرویس‌ها، وب‌سرورها و مدیریت زیرساخت ابری و CDN."
+                               data-en="Linux server administration, containerization with Docker, Mail Server deployment, service monitoring, web servers, and cloud/CDN infrastructure management.">
+                                مدیریت سرورهای لینوکسی، کانتینرسازی با Docker، راه‌اندازی Mail Server، مانیتورینگ سرویس‌ها، وب‌سرورها و مدیریت زیرساخت ابری و CDN.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">Linux</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Mail Server</span>
+                                <span class="tech-tag">Monitoring</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fab fa-windows"></i>
+                                <span data-fa="Windows Server و مجازی‌سازی VMware" data-en="Windows Server &amp; VMware Virtualization">Windows Server و مجازی‌سازی VMware</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="پیاده‌سازی شبکه‌های دامین در محیط VMware، مدیریت Active Directory، سرویس‌های DNS و DHCP، تعریف سطوح دسترسی NTFS و Share و درایوهای شبکه سازمانی."
+                               data-en="Enterprise domain deployment in VMware, Active Directory administration, DNS &amp; DHCP services, NTFS/Share permission hardening, and persistent network drives.">
+                                پیاده‌سازی شبکه‌های دامین در محیط VMware، مدیریت Active Directory، سرویس‌های DNS و DHCP، تعریف سطوح دسترسی NTFS و Share و درایوهای شبکه سازمانی.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">VMware</span>
+                                <span class="tech-tag">Windows Server</span>
+                                <span class="tech-tag">Active Directory</span>
+                                <span class="tech-tag">NTFS / GPO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Cybersecurity & Cryptography -->
+                <div class="skill-category-box">
+                    <div class="skill-cat-header">
+                        <i class="fas fa-shield-halved"></i>
+                        <h3 data-fa="امنیت سایبری و رمزنگاری کاربردی (Cybersecurity &amp; Cryptography)" data-en="Cybersecurity &amp; Applied Cryptography">
+                            امنیت سایبری و رمزنگاری کاربردی (Cybersecurity &amp; Cryptography)
+                        </h3>
+                    </div>
+                    <div class="skill-items-grid">
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fas fa-lock"></i>
+                                <span data-fa="رمزنگاری ترکیبی و پنهان‌نگاری داده" data-en="Hybrid Cryptography &amp; Steganography">رمزنگاری ترکیبی و پنهان‌نگاری داده</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="پیاده‌سازی سیستم‌های رمزنگاری لایه‌ای با ترکیب الگوریتم‌های نامتقارن و متقارن (RSA، AES-GCM، ChaCha20-Poly1305)، استخراج کلید مقاوم با PBKDF2 و تحلیل دفاع در برابر شکستن رمز با GPU."
+                               data-en="Implementing multi-layered hybrid encryption combining RSA, AES-GCM, and ChaCha20-Poly1305, resilient PBKDF2 key derivation, steganography, and defenses against GPU password cracking.">
+                                پیاده‌سازی سیستم‌های رمزنگاری لایه‌ای با ترکیب الگوریتم‌های نامتقارن و متقارن (RSA، AES-GCM، ChaCha20-Poly1305)، استخراج کلید مقاوم با PBKDF2 و تحلیل دفاع در برابر شکستن رمز با GPU.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">RSA / AES-GCM</span>
+                                <span class="tech-tag">ChaCha20</span>
+                                <span class="tech-tag">PBKDF2</span>
+                                <span class="tech-tag">Steganography</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fas fa-fire-flame-curved"></i>
+                                <span data-fa="امن‌سازی شبکه، فایروال و هاردنینگ" data-en="Network Security, Firewall &amp; Hardening">امن‌سازی شبکه، فایروال و هاردنینگ</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="پیکربندی قوانین فایروال، محدودسازی دسترسی‌ها (IP Whitelisting)، کنترل نرخ درخواست (Rate Limiting)، امن‌سازی اپلیکیشن‌های وب در برابر حملات رایج و ممیزی لاگ‌ها."
+                               data-en="Firewall rule engineering, IP whitelisting, rate limiting, web application hardening against common vulnerabilities, and security log auditing.">
+                                پیکربندی قوانین فایروال، محدودسازی دسترسی‌ها (IP Whitelisting)، کنترل نرخ درخواست (Rate Limiting)، امن‌سازی اپلیکیشن‌های وب در برابر حملات رایج و ممیزی لاگ‌ها.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">Firewall</span>
+                                <span class="tech-tag">Hardening</span>
+                                <span class="tech-tag">AppSec</span>
+                                <span class="tech-tag">Auditing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Software Development, Database & AI/ML -->
+                <div class="skill-category-box">
+                    <div class="skill-cat-header">
+                        <i class="fas fa-code"></i>
+                        <h3 data-fa="برنامه‌نویسی، دیتابیس و هوش مصنوعی (Software, DB &amp; AI/ML)" data-en="Software Development, Databases &amp; AI/ML">
+                            برنامه‌نویسی، دیتابیس و هوش مصنوعی (Software, DB &amp; AI/ML)
+                        </h3>
+                    </div>
+                    <div class="skill-items-grid">
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fas fa-laptop-code"></i>
+                                <span data-fa="توسعه وب، اسکریپت‌نویسی و اتوماسیون" data-en="Web Development, Scripting &amp; Automation">توسعه وب، اسکریپت‌نویسی و اتوماسیون</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="توسعه وب‌اپلیکیشن‌های تعاملی با JavaScript، HTML/CSS، PHP و Python، ساخت ربات‌های تلگرام، ابزارهای خط فرمان (CLI)، اتوماسیون فرآیندهای شبکه و تجربه کار با Unity/C#."
+                               data-en="Building interactive web apps with JavaScript, HTML/CSS, PHP, and Python, Telegram bots, CLI utilities, network automation scripts, and game scripting with Unity/C#.">
+                                توسعه وب‌اپلیکیشن‌های تعاملی با JavaScript، HTML/CSS، PHP و Python، ساخت ربات‌های تلگرام، ابزارهای خط فرمان (CLI)، اتوماسیون فرآیندهای شبکه و تجربه کار با Unity/C#.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">PHP / MySQL</span>
+                                <span class="tech-tag">HTML / CSS</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item-card">
+                            <div class="skill-item-title">
+                                <i class="fas fa-brain"></i>
+                                <span data-fa="دیتابیس رابطه‌ای و یادگیری ماشین" data-en="Relational Databases &amp; Machine Learning">دیتابیس رابطه‌ای و یادگیری ماشین</span>
+                            </div>
+                            <p class="skill-item-desc"
+                               data-fa="طراحی پایگاه‌داده و کوئری‌نویسی پیشرفته در SQL Server و MySQL، در کنار پیاده‌سازی مدل‌های شبکه عصبی و یادگیری ماشین با TensorFlow، Scikit-Learn، NumPy و Matplotlib."
+                               data-en="Relational database architecture and advanced querying in SQL Server &amp; MySQL, alongside neural networks and ML pipelines using TensorFlow, Scikit-Learn, NumPy, and Matplotlib.">
+                                طراحی پایگاه‌داده و کوئری‌نویسی پیشرفته در SQL Server و MySQL، در کنار پیاده‌سازی مدل‌های شبکه عصبی و یادگیری ماشین با TensorFlow، Scikit-Learn، NumPy و Matplotlib.
+                            </p>
+                            <div class="skill-tags">
+                                <span class="tech-tag">SQL Server</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">Scikit-Learn</span>
+                                <span class="tech-tag">NumPy / Matplotlib</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- PROJECTS & EXPERIENCE -->
+        <!-- ================================================= -->
+        <section id="projects" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-briefcase"></i>
+                <span data-fa="پروژه‌ها و سوابق فنی (Projects &amp; Experience)" data-en="Projects &amp; Technical Experience">پروژه‌ها و سوابق فنی (Projects &amp; Experience)</span>
+            </h2>
+
+            <div class="projects-grid">
+
+                <!-- 1. MiniMeet -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-title">
+                                <i class="fas fa-video"></i>
+                                <span data-fa="سامانه وب‌کنفرانس و کلاس مجازی MiniMeet" data-en="MiniMeet — Video Conferencing &amp; Virtual Classroom">سامانه وب‌کنفرانس و کلاس مجازی MiniMeet</span>
+                            </div>
+                            <span class="project-status-badge">Full-Stack</span>
+                        </div>
+                        <p id="projDescMinimeet" class="project-desc"
+                           data-fa="طراحی و توسعه اپلیکیشن کامل وب‌کنفرانس و کلاس مجازی با قابلیت احراز هویت کاربران، ساخت و عضویت در اتاق با لینک دعوت، اشتراک‌گذاری صفحه، وب‌کم، حالت تمام‌صفحه، چت زنده و پنل کنترل ادمین برای مدیریت شرکت‌کنندگان."
+                           data-en="Full-stack web video conferencing and virtual classroom platform featuring user authentication, room creation &amp; invite links, screen sharing, webcam toggling, fullscreen mode, live chat, and admin controls.">
+                            طراحی و توسعه اپلیکیشن کامل وب‌کنفرانس و کلاس مجازی با قابلیت احراز هویت کاربران، ساخت و عضویت در اتاق با لینک دعوت، اشتراک‌گذاری صفحه، وب‌کم، حالت تمام‌صفحه، چت زنده و پنل کنترل ادمین برای مدیریت شرکت‌کنندگان.
+                        </p>
+                    </div>
+                    <div class="project-techs">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">WebRTC / Video</span>
+                        <span class="tech-tag">Live Chat</span>
+                        <span class="tech-tag">Auth &amp; Admin</span>
+                    </div>
+                </div>
+
+                <!-- 2. Onion Crypto CLI -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-title">
+                                <i class="fas fa-user-lock"></i>
+                                <span data-fa="ابزار رمزنگاری لایه‌ای و استگانوگرافی (Onion Crypto)" data-en="Layered Onion Encryption &amp; Steganography CLI">ابزار رمزنگاری لایه‌ای و استگانوگرافی (Onion Crypto)</span>
+                            </div>
+                            <span class="project-status-badge">Security</span>
+                        </div>
+                        <p id="projDescOnion" class="project-desc"
+                           data-fa="توسعه ابزار خط فرمان (CLI) با پایتون برای رمزنگاری هیبریدی چندلایه (Onion Encryption با فرمت .onion) با ترکیب RSA، AES-GCM، ChaCha20-Poly1305، اشتقاق کلید امن PBKDF2 و پنهان‌نگاری (Steganography)."
+                           data-en="Python CLI security suite implementing layered hybrid Onion Encryption (.onion) combining RSA, AES-GCM, ChaCha20-Poly1305, PBKDF2 key derivation, key extraction, and steganography.">
+                            توسعه ابزار خط فرمان (CLI) با پایتون برای رمزنگاری هیبریدی چندلایه (Onion Encryption با فرمت .onion) با ترکیب RSA، AES-GCM، ChaCha20-Poly1305، اشتقاق کلید امن PBKDF2 و پنهان‌نگاری (Steganography).
+                        </p>
+                    </div>
+                    <div class="project-techs">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">RSA / AES-GCM</span>
+                        <span class="tech-tag">ChaCha20</span>
+                        <span class="tech-tag">Steganography</span>
+                    </div>
+                </div>
+
+                <!-- 3. Windows Server & VMware Lab -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-title">
+                                <i class="fas fa-sitemap"></i>
+                                <span data-fa="زیرساخت دامین سازمانی Windows Server و VMware" data-en="Enterprise Windows Server &amp; VMware Infrastructure">زیرساخت دامین سازمانی Windows Server و VMware</span>
+                            </div>
+                            <span class="project-status-badge">SysAdmin</span>
+                        </div>
+                        <p id="projDescWinserver" class="project-desc"
+                           data-fa="پیاده‌سازی کامل محیط شبکه سازمانی با Windows Server 2019 و کلاینت‌ها در VMware شامل IP استاتیک، Active Directory Domain Services، DNS، DHCP، سیاست‌های گروهی، مجوزهای NTFS/Share و درایوهای شبکه ماندگار."
+                           data-en="Complete virtualized enterprise domain lab using Windows Server 2019 in VMware configuring static IPs, Active Directory (company.local), DNS, DHCP, NTFS/Share permissions, and persistent network drives.">
+                            پیاده‌سازی کامل محیط شبکه سازمانی با Windows Server 2019 و کلاینت‌ها در VMware شامل IP استاتیک، Active Directory Domain Services، DNS، DHCP، سیاست‌های گروهی، مجوزهای NTFS/Share و درایوهای شبکه ماندگار.
+                        </p>
+                    </div>
+                    <div class="project-techs">
+                        <span class="tech-tag">Windows Server 2019</span>
+                        <span class="tech-tag">Active Directory</span>
+                        <span class="tech-tag">VMware</span>
+                        <span class="tech-tag">DNS / DHCP</span>
+                    </div>
+                </div>
+
+                <!-- 4. Network & VoIP Deployments -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-title">
+                                <i class="fas fa-headset"></i>
+                                <span data-fa="راه‌اندازی شبکه‌های Cisco/MikroTik و سیستم‌های VoIP" data-en="Cisco/MikroTik Networking &amp; VoIP Systems">راه‌اندازی شبکه‌های Cisco/MikroTik و سیستم‌های VoIP</span>
+                            </div>
+                            <span class="project-status-badge">Net &amp; VoIP</span>
+                        </div>
+                        <p id="projDescVoip" class="project-desc"
+                           data-fa="طراحی و پیکربندی زیرساخت‌های LAN/WAN، سناریوهای Routing &amp; Switching، VLAN و VPN روی تجهیزات Cisco و MikroTik در کنار استقرار و مدیریت مراکز تلفن تحت شبکه با FreePBX، Issabel، داخلی‌های SIP، ترانک‌ها و ضبط مکالمات."
+                           data-en="Designing LAN/WAN architectures, VLAN/VPN topologies on Cisco &amp; MikroTik alongside deploying IP telephony systems using FreePBX, Issabel, Asterisk, SIP extensions, trunks, and call recording.">
+                            طراحی و پیکربندی زیرساخت‌های LAN/WAN، سناریوهای Routing &amp; Switching، VLAN و VPN روی تجهیزات Cisco و MikroTik در کنار استقرار و مدیریت مراکز تلفن تحت شبکه با FreePBX، Issabel، داخلی‌های SIP، ترانک‌ها و ضبط مکالمات.
+                        </p>
+                    </div>
+                    <div class="project-techs">
+                        <span class="tech-tag">Cisco / MikroTik</span>
+                        <span class="tech-tag">FreePBX / Issabel</span>
+                        <span class="tech-tag">Asterisk</span>
+                        <span class="tech-tag">VLAN / VPN</span>
+                    </div>
+                </div>
+
+                <!-- 5. Neural Networks & ML -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-title">
+                                <i class="fas fa-brain"></i>
+                                <span data-fa="تحلیل شبکه‌های عصبی و مدل‌های یادگیری ماشین" data-en="Neural Network &amp; ML Classification Pipeline">تحلیل شبکه‌های عصبی و مدل‌های یادگیری ماشین</span>
+                            </div>
+                            <span class="project-status-badge">AI / ML</span>
+                        </div>
+                        <p id="projDescAi" class="project-desc"
+                           data-fa="توسعه و تحلیل مدل‌های شبکه عصبی با TensorFlow و Scikit-Learn جهت ارزیابی اثر عمق لایه‌ها و تعداد نورون‌ها بر دقت، Overfitting و Underfitting در کنار پیاده‌سازی و مقایسه کرنل‌های SVM و خوشه‌بندی K-Means."
+                           data-en="Deep learning and machine learning suite in Python evaluating layer/neuron architectures on accuracy, overfitting &amp; underfitting with TensorFlow, plus SVM kernel comparison and K-Means clustering.">
+                            توسعه و تحلیل مدل‌های شبکه عصبی با TensorFlow و Scikit-Learn جهت ارزیابی اثر عمق لایه‌ها و تعداد نورون‌ها بر دقت، Overfitting و Underfitting در کنار پیاده‌سازی و مقایسه کرنل‌های SVM و خوشه‌بندی K-Means.
+                        </p>
+                    </div>
+                    <div class="project-techs">
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">Scikit-Learn</span>
+                        <span class="tech-tag">SVM &amp; K-Means</span>
+                        <span class="tech-tag">Matplotlib</span>
+                    </div>
+                </div>
+
+                <!-- 6. MedicalLabDB -->
+                <div class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-title">
+                                <i class="fas fa-database"></i>
+                                <span data-fa="پایگاه‌داده رابطه‌ای آزمایشگاه (MedicalLabDB)" data-en="MedicalLabDB Relational Database System">پایگاه‌داده رابطه‌ای آزمایشگاه (MedicalLabDB)</span>
+                            </div>
+                            <span class="project-status-badge">Database</span>
+                        </div>
+                        <p id="projDescDb" class="project-desc"
+                           data-fa="طراحی و پیاده‌سازی پایگاه‌داده رابطه‌ای جامع در SQL Server شامل مدل‌سازی جداول نرمال‌شده، کوئری‌های چندجدولی (JOIN)، گزارش‌گیری مالی تجمیعی و پیاده‌سازی عملیات جبر رابطه‌ای."
+                           data-en="End-to-end relational database engineered in SQL Server featuring normalized schemas, multi-table joins, aggregate financial analytics queries, and formal relational algebra operations.">
+                            طراحی و پیاده‌سازی پایگاه‌داده رابطه‌ای جامع در SQL Server شامل مدل‌سازی جداول نرمال‌شده، کوئری‌های چندجدولی (JOIN)، گزارش‌گیری مالی تجمیعی و پیاده‌سازی عملیات جبر رابطه‌ای.
+                        </p>
+                    </div>
+                    <div class="project-techs">
+                        <span class="tech-tag">SQL Server</span>
+                        <span class="tech-tag">T-SQL</span>
+                        <span class="tech-tag">Normalization</span>
+                        <span class="tech-tag">Analytics</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- EDUCATION, RESEARCH & INTERESTS -->
+        <!-- ================================================= -->
+        <section id="education" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-graduation-cap"></i>
+                <span data-fa="تحصیلات، پژوهش و علایق فردی" data-en="Education, Research &amp; Interests">تحصیلات، پژوهش و علایق فردی</span>
+            </h2>
+
+            <div class="two-col-grid">
+                <div>
+                    <div class="info-item-block">
+                        <h4>
+                            <i class="fas fa-university"></i>
+                            <span data-fa="تحصیلات" data-en="Education">تحصیلات</span>
+                        </h4>
+                        <p id="educationFullText"
+                           data-fa="دانشجوی مهندسی کامپیوتر – دانشگاه شهید شمسی‌پور (Shahid Shamsipour University)"
+                           data-en="Computer Engineering – Shahid Shamsipour University">
+                           دانشجوی مهندسی کامپیوتر – دانشگاه شهید شمسی‌پور (Shahid Shamsipour University)
+                        </p>
+                    </div>
+
+                    <div class="info-item-block">
+                        <h4>
+                            <i class="fas fa-file-shield"></i>
+                            <span data-fa="تمرکز پژوهشی و ارائه‌های فنی" data-en="Technical Research &amp; Presentations">تمرکز پژوهشی و ارائه‌های فنی</span>
+                        </h4>
+                        <p id="researchFocusText"
+                           data-fa="پژوهش و ارائه تخصصی در حوزه رمزنگاری ترکیبی، روش‌های دفاع در برابر حملات شکستن رمز با GPU، امن‌سازی زیرساخت شبکه و خودکارسازی فرآیندهای سیستمی."
+                           data-en="Technical research and presentations on hybrid cryptography, defenses against GPU password-cracking attacks, network hardening, and systems automation.">
+                            پژوهش و ارائه تخصصی در حوزه رمزنگاری ترکیبی، روش‌های دفاع در برابر حملات شکستن رمز با GPU، امن‌سازی زیرساخت شبکه و خودکارسازی فرآیندهای سیستمی.
+                        </p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="info-item-block">
+                        <h4>
+                            <i class="fas fa-language"></i>
+                            <span data-fa="زبان‌ها" data-en="Languages">زبان‌ها</span>
+                        </h4>
+                        <p id="languagesText"
+                           data-fa="• زبان فارسی: زبان مادری (Native)<br>• زبان انگلیسی: مسلط به متون فنی، مستندات شبکه و برنامه‌نویسی"
+                           data-en="• Persian: Native<br>• English: Proficient in technical documentation, networking &amp; engineering">
+                            • زبان فارسی: زبان مادری (Native)<br>• زبان انگلیسی: مسلط به متون فنی، مستندات شبکه و برنامه‌نویسی
+                        </p>
+                    </div>
+
+                    <div class="info-item-block">
+                        <h4>
+                            <i class="fas fa-gamepad"></i>
+                            <span data-fa="علایق فنی و فردی" data-en="Personal &amp; Tech Interests">علایق فنی و فردی</span>
+                        </h4>
+                        <p id="interestsText"
+                           data-fa="امنیت سایبری و ترمینال لینوکس، کدنویسی و بازی‌سازی، طراحی دیجیتال و ادیت ویدیو، گیمینگ و دنیای سخت‌افزار."
+                           data-en="Cybersecurity &amp; Linux terminals, software &amp; game development, digital art &amp; video editing, gaming and hardware.">
+                            امنیت سایبری و ترمینال لینوکس، کدنویسی و بازی‌سازی، طراحی دیجیتال و ادیت ویدیو، گیمینگ و دنیای سخت‌افزار.
+                        </p>
+                        <div class="interests-tags-container">
+                            <span class="interest-pill"><i class="fas fa-terminal"></i> <span data-fa="لینوکس و امنیت" data-en="Linux &amp; Security">لینوکس و امنیت</span></span>
+                            <span class="interest-pill"><i class="fas fa-code"></i> <span data-fa="برنامه‌نویسی و بازی‌سازی" data-en="Coding &amp; Game Dev">برنامه‌نویسی و بازی‌سازی</span></span>
+                            <span class="interest-pill"><i class="fas fa-wand-magic-sparkles"></i> <span data-fa="طراحی دیجیتال و ادیت" data-en="Digital Art &amp; Editing">طراحی دیجیتال و ادیت</span></span>
+                            <span class="interest-pill"><i class="fas fa-gamepad"></i> <span data-fa="گیمینگ" data-en="Gaming">گیمینگ</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- INTERACTIVE LINUX & NETWORK TERMINAL CONSOLE -->
+        <!-- ================================================= -->
+        <section id="terminal" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-terminal"></i>
+                <span data-fa="کنسول زنده سیستم و شبکه (Interactive Terminal)" data-en="Interactive System &amp; Network Terminal">کنسول زنده سیستم و شبکه (Interactive Terminal)</span>
+            </h2>
+
+            <div class="terminal">
+                <div class="terminal-header">
+                    <span class="terminal-dot dot-red"></span>
+                    <span class="terminal-dot dot-yellow"></span>
+                    <span class="terminal-dot dot-green"></span>
+                    <span class="terminal-header-title">root@mahdi-net:~#</span>
+                </div>
+                <div id="terminalScreen" class="terminal-screen">
+                    <div id="terminalHistory" class="terminal-history"></div>
+                    <div class="terminal-prompt-row">
+                        <span class="terminal-prompt-user">root@mahdi-net:~#</span>
+                        <input type="text" id="terminalInput" class="terminal-input-field" autocomplete="off" spellcheck="false" aria-label="Terminal command input" placeholder="type 'help'...">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- CONTACT FORM -->
+        <!-- ================================================= -->
+        <section id="contact" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-paper-plane"></i>
+                <span data-fa="درخواست همکاری و مشاوره" data-en="Contact &amp; Consultation Request">درخواست همکاری و مشاوره</span>
+            </h2>
+
+            <form id="contactForm" novalidate>
+                <!-- Anti-spam Honeypot -->
+                <div class="hp-field" aria-hidden="true">
+                    <label for="website">Website</label>
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <div class="form-row">
+                    <input type="text" id="full_name" name="full_name"
+                           placeholder="نام و نام خانوادگی"
+                           data-placeholder-fa="نام و نام خانوادگی"
+                           data-placeholder-en="Full Name"
+                           autocomplete="name"
+                           aria-label="نام و نام خانوادگی"
+                           maxlength="120"
+                           required>
+
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="شماره تماس (مثال: +98 900 000 0000)"
+                           data-placeholder-fa="شماره تماس (مثال: +98 900 000 0000)"
+                           data-placeholder-en="Phone Number"
+                           autocomplete="tel"
+                           aria-label="شماره تماس"
+                           maxlength="30"
+                           required>
+                </div>
+
+                <div class="form-row">
+                    <input type="email" id="email" name="email"
+                           placeholder="ایمیل (اختیاری)"
+                           data-placeholder-fa="ایمیل (اختیاری)"
+                           data-placeholder-en="Email (Optional)"
+                           autocomplete="email"
+                           aria-label="ایمیل"
+                           maxlength="150">
+
+                    <select id="service_type" name="service_type" aria-label="نوع درخواست">
+                        <option value="network" data-fa="مشاوره و زیرساخت شبکه" data-en="Network Consultation &amp; Infrastructure">مشاوره و زیرساخت شبکه</option>
+                        <option value="voip" data-fa="راه‌اندازی و پشتیبانی VoIP" data-en="VoIP Deployment &amp; Support">راه‌اندازی و پشتیبانی VoIP</option>
+                        <option value="linux" data-fa="سرور لینوکس / ویندوز / امنیت" data-en="Linux / Windows Server &amp; Security">سرور لینوکس / ویندوز / امنیت</option>
+                        <option value="dev" data-fa="برنامه‌نویسی، وب و اتوماسیون" data-en="Development, Web &amp; Automation">برنامه‌نویسی، وب و اتوماسیون</option>
+                        <option value="other" data-fa="سایر موارد" data-en="Other">سایر موارد</option>
+                    </select>
+                </div>
+
+                <textarea id="message" name="message" rows="6"
+                          placeholder="شرح درخواست یا پروژه شما..."
+                          data-placeholder-fa="شرح درخواست یا پروژه شما..."
+                          data-placeholder-en="Describe your request or project..."
+                          aria-label="شرح درخواست"
+                          maxlength="2500"
+                          required></textarea>
+
+                <button type="submit">
+                    <i class="fas fa-paper-plane"></i>
+                    <span data-fa="ارسال درخواست" data-en="Send Request">ارسال درخواست</span>
+                </button>
+            </form>
+
+            <div id="formStatus" role="status" aria-live="polite"></div>
+        </section>
+
+        <!-- ================================================= -->
+        <!-- DIRECT CONTACT & SOCIAL LINKS -->
+        <!-- ================================================= -->
+        <section id="links" class="card section">
+            <h2 class="section-title">
+                <i class="fas fa-address-book"></i>
+                <span data-fa="ارتباط مستقیم با من" data-en="Direct Contact Channels">ارتباط مستقیم با من</span>
+            </h2>
+
+            <div class="contact-links">
+                <a id="linkTelegram" href="https://t.me/imlilmehdi" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <i class="fab fa-telegram"></i>
+                    <span>Telegram</span>
+                </a>
+
+                <a id="linkInstagram" href="https://instagram.com/maybelilmehdi" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+
+                <a id="linkEmail" href="mailto:hello@example.com" class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+
+                <a id="linkLinkedin" href="https://www.linkedin.com/in/mehdi-torkaman-pari-059478417" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================================================= -->
+    <!-- FOOTER -->
+    <!-- ================================================= -->
+    <footer class="footer">
+        <div class="footer-left">
+            © 2026 Mahdi Torkaman Pari | Network Engineer &amp; Developer
+        </div>
+
+        <div class="footer-right">
+            <span data-fa="IP بازدیدکننده:" data-en="Visitor IP:">IP بازدیدکننده:</span>
+            <span id="footer-ip">Detecting...</span>
+        </div>
+    </footer>
+
+    <!-- ================================================= -->
+    <!-- ASTRO AI ASSISTANT BOT WIDGET (TURQUOISE EDITION) -->
+    <!-- ================================================= -->
+    <div id="astro-widget-container">
+        <div id="astro-bot" class="breathing" role="button" tabindex="0" aria-label="Open Astro AI Assistant" title="کلیک کنید تا با دستیار هوشمند مهدی گپ بزنیم!">
+            <svg class="astro-svg" viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg">
+                <g class="astro-body-group">
+                    <!-- Antenna -->
+                    <line x1="40" y1="12" x2="40" y2="4" stroke="#00b8ae" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="40" cy="4" r="3.5" fill="#2ef2e4"/>
+                    <!-- Left Arm -->
+                    <g class="arm-left">
+                        <rect x="12" y="48" width="11" height="20" rx="5.5" fill="#f2fffe" stroke="#00b8ae" stroke-width="2"/>
+                    </g>
+                    <!-- Right Arm -->
+                    <g class="arm-right">
+                        <rect x="57" y="48" width="11" height="20" rx="5.5" fill="#f2fffe" stroke="#00b8ae" stroke-width="2"/>
+                    </g>
+                    <!-- Left Leg -->
+                    <g class="leg-left">
+                        <rect x="26" y="70" width="12" height="18" rx="6" fill="#f2fffe" stroke="#00b8ae" stroke-width="2"/>
+                        <ellipse cx="32" cy="88" rx="7" ry="4" fill="#00b8ae"/>
+                    </g>
+                    <!-- Right Leg -->
+                    <g class="leg-right">
+                        <rect x="42" y="70" width="12" height="18" rx="6" fill="#f2fffe" stroke="#00b8ae" stroke-width="2"/>
+                        <ellipse cx="48" cy="88" rx="7" ry="4" fill="#00b8ae"/>
+                    </g>
+                    <!-- Torso -->
+                    <rect x="21" y="45" width="38" height="32" rx="16" fill="#f2fffe" stroke="#00b8ae" stroke-width="2.2"/>
+                    <path d="M 30 48 Q 40 55 50 48" fill="none" stroke="#00b8ae" stroke-width="3"/>
+                    <circle cx="40" cy="60" r="4" fill="#2ef2e4"/>
+                    <!-- Head -->
+                    <rect x="14" y="10" width="52" height="38" rx="19" fill="#f2fffe" stroke="#00b8ae" stroke-width="2.2"/>
+                    <rect x="10" y="22" width="6" height="14" rx="3" fill="#00b8ae"/>
+                    <rect x="64" y="22" width="6" height="14" rx="3" fill="#00b8ae"/>
+                    <!-- Visor -->
+                    <rect x="19" y="16" width="42" height="26" rx="12" fill="#06191e" stroke="#00b8ae" stroke-width="1.5"/>
+                    <!-- Digital Eyes -->
+                    <g class="digital-eye">
+                        <rect x="26" y="23" width="9" height="11" rx="4.5" fill="#2ef2e4"/>
+                        <rect x="45" y="23" width="9" height="11" rx="4.5" fill="#2ef2e4"/>
+                        <circle cx="29" cy="26" r="1.5" fill="#ffffff"/>
+                        <circle cx="48" cy="26" r="1.5" fill="#ffffff"/>
+                    </g>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Astro Chat Modal -->
+    <div id="astro-chat-modal" role="dialog" aria-label="Astro AI Chat">
+        <div class="astro-chat-header">
+            <span id="astroHeaderTitle" data-fa="🤖 دستیار هوشمند سایت مهدی (Astro AI)" data-en="🤖 Mahdi's AI Assistant (Astro)">
+                🤖 دستیار هوشمند سایت مهدی (Astro AI)
+            </span>
+            <button class="astro-chat-close" id="astro-close-btn" type="button" aria-label="Close">&times;</button>
+        </div>
+
+        <div class="astro-quick-chips" id="astroQuickChips">
+            <button type="button" class="astro-chip" data-fa="مهارت‌های مهدی چیه؟" data-en="What are Mahdi's skills?">مهارت‌های مهدی چیه؟</button>
+            <button type="button" class="astro-chip" data-fa="پروژه‌هاش رو بگو" data-en="Tell me about his projects">پروژه‌هاش رو بگو</button>
+            <button type="button" class="astro-chip" data-fa="راه‌های ارتباطی" data-en="How to contact him?">راه‌های ارتباطی</button>
+            <button type="button" class="astro-chip" data-fa="تو کی هستی؟" data-en="Who are you?">تو کی هستی؟</button>
+        </div>
+
+        <div class="astro-chat-messages" id="astro-messages">
+            <div class="astro-msg bot">سلام! من استرو، دستیار هوشمند سایت مهدی هستم 🩵 هر سوالی درباره شبکه، پروژه‌ها یا همکاری داری بپرس!</div>
+        </div>
+
+        <div class="astro-chat-input-area">
+            <input type="text" id="astro-user-input"
+                   placeholder="پیام خود را بنویسید..."
+                   data-placeholder-fa="پیام خود را بنویسید..."
+                   data-placeholder-en="Type your message..."
+                   maxlength="600"
+                   autocomplete="off">
+            <button id="astro-send-btn" type="button" data-fa="ارسال" data-en="Send">ارسال</button>
+        </div>
+    </div>
+
+    <!-- Main Script -->
+    <script src="./js/app.js?v=20261225"></script>
+</body>
+
+</html>

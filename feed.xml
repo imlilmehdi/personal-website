@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>مهدی ترکمان پری | مهندس شبکه، VoIP، امنیت و برنامه‌نویس</title>
+    <link>https://mahditorkamanpari.ir/</link>
+    <description>وب‌سایت شخصی، پروژه‌ها و خدمات تخصصی مهدی ترکمان پری در حوزه زیرساخت شبکه (Cisco و MikroTik)، سیستم‌های VoIP، سرورهای لینوکس و ویندوز، امنیت سایبری و برنامه‌نویسی.</description>
+    <language>fa-ir</language>
+    <lastBuildDate>Thu, 24 Dec 2026 19:00:00 +0330</lastBuildDate>
+    <atom:link href="https://mahditorkamanpari.ir/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://mahditorkamanpari.ir/images/icon-192.png</url>
+      <title>مهدی ترکمان پری | مهندس شبکه و برنامه‌نویس</title>
+      <link>https://mahditorkamanpari.ir/</link>
+    </image>
+
+    <item>
+      <title>طراحی و پیاده‌سازی زیرساخت شبکه (Cisco و MikroTik) و سیستم‌های VoIP</title>
+      <link>https://mahditorkamanpari.ir/#skills</link>
+      <guid isPermaLink="true">https://mahditorkamanpari.ir/#skills</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0330</pubDate>
+      <description>طراحی LAN/WAN، Routing &amp; Switching، VLAN، VPN و استقرار مراکز تلفن FreePBX، Issabel و Asterisk توسط مهدی ترکمان پری.</description>
+    </item>
+
+    <item>
+      <title>سامانه وب‌کنفرانس و کلاس مجازی MiniMeet</title>
+      <link>https://mahditorkamanpari.ir/#projects</link>
+      <guid isPermaLink="true">https://mahditorkamanpari.ir/#projects</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0330</pubDate>
+      <description>توسعه اپلیکیشن کامل وب‌کنفرانس و کلاس مجازی با احراز هویت، اشتراک‌گذاری صفحه، چت زنده و پنل ادمین.</description>
+    </item>
+
+    <item>
+      <title>ابزار رمزنگاری هیبریدی چندلایه و استگانوگرافی (Onion Crypto CLI)</title>
+      <link>https://mahditorkamanpari.ir/#projects</link>
+      <guid isPermaLink="false">https://mahditorkamanpari.ir/#onion-crypto</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 +0330</pubDate>
+      <description>پیاده‌سازی رمزنگاری لایه‌ای با ترکیب RSA، AES-GCM، ChaCha20-Poly1305، PBKDF2 و پنهان‌نگاری داده در پایتون.</description>
+    </item>
+
+    <item>
+      <title>زیرساخت دامین سازمانی Windows Server 2019 و VMware</title>
+      <link>https://mahditorkamanpari.ir/#projects</link>
+      <guid isPermaLink="false">https://mahditorkamanpari.ir/#winserver-lab</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0330</pubDate>
+      <description>راه‌اندازی Active Directory، DNS، DHCP، مجوزهای NTFS/Share و درایوهای شبکه سازمانی در محیط مجازی‌سازی VMware.</description>
+    </item>
+  </channel>
+</rss>
